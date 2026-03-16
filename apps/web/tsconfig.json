@@ -1,0 +1,4 @@
+{
+  "extends": "@barberbot/tsconfig/react.json",
+  "include": ["src"]
+}

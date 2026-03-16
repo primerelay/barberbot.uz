@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+:root {
+  --color-background: 245 245 245;
+  --color-surface: 255 255 255;
+  --color-surface-light: 249 250 251;
+  --color-surface-lighter: 229 231 235;
+  --color-accent: 17 24 39;
+  --color-muted: 107 114 128;
+  --color-dim: 156 163 175;
+  --color-label: 55 65 81;
+  color-scheme: light;
+}
+
+.dark {
+  --color-background: 18 18 18;
+  --color-surface: 30 30 30;
+  --color-surface-light: 42 42 42;
+  --color-surface-lighter: 51 51 51;
+  --color-accent: 245 245 245;
+  --color-muted: 156 163 175;
+  --color-dim: 107 114 128;
+  --color-label: 209 213 219;
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-background text-accent antialiased;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-surface-light));
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-surface-lighter));
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--color-muted));
+}
+
+/* Form color-scheme follows theme */
+input,
+textarea,
+select {
+  color-scheme: inherit;
+}
+
+/* Focus ring color */
+*:focus-visible {
+  outline-color: #FF7A00;
+}

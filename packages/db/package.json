@@ -1,0 +1,27 @@
+{
+  "name": "@barberbot/db",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "type-check": "tsc --noEmit",
+    "db:seed": "tsx src/seed/seed.ts"
+  },
+  "dependencies": {
+    "mongoose": "^8.5.0",
+    "bcryptjs": "^2.4.3",
+    "@barberbot/config": "workspace:*",
+    "@barberbot/types": "workspace:*",
+    "@barberbot/constants": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^20.14.0",
+    "@barberbot/tsconfig": "workspace:*",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}

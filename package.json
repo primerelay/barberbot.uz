@@ -1,0 +1,31 @@
+{
+  "name": "barberbot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "barberbot.uz — Multi-tenant SaaS for barbershops in Uzbekistan",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:api": "turbo run dev --filter=api",
+    "dev:web": "turbo run dev --filter=web",
+    "dev:client-bot": "turbo run dev --filter=client-bot",
+    "dev:admin-bot": "turbo run dev --filter=admin-bot",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "type-check": "turbo run type-check",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,json,md}\"",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "db:seed": "turbo run db:seed --filter=@barberbot/db"
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5",
+    "turbo": "^2.3.0",
+    "typescript": "^5.5.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}
